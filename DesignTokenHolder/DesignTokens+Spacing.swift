@@ -51,30 +51,6 @@ extension DesignTokens {
         static let _15: CGFloat = 6
         /// 10px - 2.5 units
         static let _25: CGFloat = 10
-
-        /// All spacing tokens with their metadata
-        static let allCases: [(name: String, value: CGFloat, description: String)] = [
-            ("_0", 0, "Zero spacing"),
-            ("_1", 4, "4px - Base unit"),
-            ("_2", 8, "8px - 2 units"),
-            ("_3", 12, "12px - 3 units"),
-            ("_4", 16, "16px - 4 units"),
-            ("_5", 20, "20px - 5 units"),
-            ("_6", 24, "24px - 6 units"),
-            ("_8", 32, "32px - 8 units"),
-            ("_10", 40, "40px - 10 units"),
-            ("_12", 48, "48px - 12 units"),
-            ("_16", 64, "64px - 16 units"),
-            ("_20", 80, "80px - 20 units"),
-            ("_24", 96, "96px - 24 units"),
-            ("_32", 128, "128px - 32 units"),
-            ("_40", 160, "160px - 40 units"),
-            ("_48", 192, "192px - 48 units"),
-            ("_64", 256, "256px - 64 units"),
-            ("_05", 2, "2px - Half unit"),
-            ("_15", 6, "6px - 1.5 units"),
-            ("_25", 10, "10px - 2.5 units")
-        ]
     }
 
     /// Border width tokens
@@ -87,14 +63,6 @@ extension DesignTokens {
         static let md: CGFloat = 2
         /// Thick border
         static let lg: CGFloat = 4
-
-        /// All border width tokens with their metadata
-        static let allCases: [(name: String, value: CGFloat, description: String)] = [
-            ("none", 0, "No border"),
-            ("sm", 1, "Thin border"),
-            ("md", 2, "Medium border"),
-            ("lg", 4, "Thick border")
-        ]
     }
 
     /// Border radius tokens
@@ -113,16 +81,5 @@ extension DesignTokens {
         static let _2xl: CGFloat = 16
         /// Full rounding - circular/pill shapes
         static let full: CGFloat = 9999
-
-        /// All border radius tokens with their metadata
-        static let allCases: [(name: String, value: CGFloat, description: String)] = [
-            ("none", 0, "No rounding - sharp corners"),
-            ("sm", 2, "2px - Subtle rounding"),
-            ("md", 4, "4px - Standard rounding"),
-            ("lg", 8, "8px - Noticeable rounding"),
-            ("xl", 12, "12px - Large rounding"),
-            ("_2xl", 16, "16px - Extra large rounding"),
-            ("full", 9999, "Full rounding - circular/pill shapes")
-        ]
     }
 }

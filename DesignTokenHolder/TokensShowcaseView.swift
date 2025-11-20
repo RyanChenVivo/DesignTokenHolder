@@ -179,17 +179,28 @@ struct SpacingShowcase: View {
                     .font(DesignTokens.Typography.xl(weight: .bold))
                     .padding(.bottom, DesignTokens.Spacing._2)
 
-                ForEach(DesignTokens.Spacing.allCases, id: \.name) { spacing in
+                ForEach([
+                    ("0", DesignTokens.Spacing._0, "0px"),
+                    ("1", DesignTokens.Spacing._1, "4px"),
+                    ("2", DesignTokens.Spacing._2, "8px"),
+                    ("3", DesignTokens.Spacing._3, "12px"),
+                    ("4", DesignTokens.Spacing._4, "16px"),
+                    ("5", DesignTokens.Spacing._5, "20px"),
+                    ("6", DesignTokens.Spacing._6, "24px"),
+                    ("8", DesignTokens.Spacing._8, "32px"),
+                    ("10", DesignTokens.Spacing._10, "40px"),
+                    ("12", DesignTokens.Spacing._12, "48px"),
+                ], id: \.0) { name, value, description in
                     HStack {
-                        Text("Spacing.\(spacing.name)")
+                        Text("Spacing.\(name)")
                             .font(DesignTokens.Typography.sm(weight: .medium))
                             .frame(width: 100, alignment: .leading)
 
                         Rectangle()
                             .fill(Color("ColorsPrimaryBase"))
-                            .frame(width: spacing.value, height: 20)
+                            .frame(width: value, height: 20)
 
-                        Text(spacing.description)
+                        Text(description)
                             .font(DesignTokens.Typography.xs())
                             .foregroundColor(Color("ColorsMutedForeground"))
                     }
@@ -300,8 +311,16 @@ struct BordersShowcase: View {
                     .font(DesignTokens.Typography.xl(weight: .bold))
 
                 VStack(spacing: DesignTokens.Spacing._4) {
-                    ForEach(DesignTokens.BorderRadius.allCases, id: \.name) { borderRadius in
-                        BorderRadiusExample(name: borderRadius.name, radius: borderRadius.value, description: borderRadius.description)
+                    ForEach([
+                        ("none", DesignTokens.BorderRadius.none, "No rounding - sharp corners"),
+                        ("sm", DesignTokens.BorderRadius.sm, "2px - Subtle rounding"),
+                        ("md", DesignTokens.BorderRadius.md, "4px - Standard rounding"),
+                        ("lg", DesignTokens.BorderRadius.lg, "8px - Noticeable rounding"),
+                        ("xl", DesignTokens.BorderRadius.xl, "12px - Large rounding"),
+                        ("2xl", DesignTokens.BorderRadius._2xl, "16px - Extra large rounding"),
+                        ("full", DesignTokens.BorderRadius.full, "Full rounding - circular/pill shapes"),
+                    ], id: \.0) { name, radius, description in
+                        BorderRadiusExample(name: name, radius: radius, description: description)
                     }
                 }
 
@@ -313,8 +332,13 @@ struct BordersShowcase: View {
                     .font(DesignTokens.Typography.xl(weight: .bold))
 
                 VStack(spacing: DesignTokens.Spacing._4) {
-                    ForEach(DesignTokens.BorderWidth.allCases, id: \.name) { borderWidth in
-                        BorderWidthExample(name: borderWidth.name, width: borderWidth.value, description: borderWidth.description)
+                    ForEach([
+                        ("none", DesignTokens.BorderWidth.none, "No border"),
+                        ("sm", DesignTokens.BorderWidth.sm, "Thin border"),
+                        ("md", DesignTokens.BorderWidth.md, "Medium border"),
+                        ("lg", DesignTokens.BorderWidth.lg, "Thick border"),
+                    ], id: \.0) { name, width, description in
+                        BorderWidthExample(name: name, width: width, description: description)
                     }
                 }
             }

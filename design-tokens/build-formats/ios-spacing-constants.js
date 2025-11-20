@@ -66,8 +66,6 @@ extension DesignTokens {
     /// Spacing scale tokens
     enum Spacing {
 `;
-      // Generate individual properties
-      const spacingCases = [];
       spacing.forEach(({ name, value, description }) => {
         if (description) {
           output += `        /// ${description}\n`;
@@ -81,19 +79,7 @@ extension DesignTokens {
         // Replace hyphens with underscores
         propName = propName.replace(/-/g, '_');
         output += `        static let ${propName}: CGFloat = ${value}\n`;
-
-        // Store for allCases array
-        spacingCases.push({ propName, value, description: description || '' });
       });
-
-      // Generate allCases array
-      output += `\n        /// All spacing tokens with their metadata\n`;
-      output += `        static let allCases: [(name: String, value: CGFloat, description: String)] = [\n`;
-      spacingCases.forEach(({ propName, value, description }, index) => {
-        const comma = index < spacingCases.length - 1 ? ',' : '';
-        output += `            ("${propName}", ${value}, "${description}")${comma}\n`;
-      });
-      output += `        ]\n`;
 
       output += `    }\n`;
     }
@@ -104,27 +90,13 @@ extension DesignTokens {
     /// Border width tokens
     enum BorderWidth {
 `;
-      // Generate individual properties
-      const borderWidthCases = [];
       borderWidth.forEach(({ name, value, description }) => {
         if (description) {
           output += `        /// ${description}\n`;
         }
         const propName = name.replace(/^BordersWidth/, '').toLowerCase();
         output += `        static let ${propName}: CGFloat = ${value}\n`;
-
-        // Store for allCases array
-        borderWidthCases.push({ propName, value, description: description || '' });
       });
-
-      // Generate allCases array
-      output += `\n        /// All border width tokens with their metadata\n`;
-      output += `        static let allCases: [(name: String, value: CGFloat, description: String)] = [\n`;
-      borderWidthCases.forEach(({ propName, value, description }, index) => {
-        const comma = index < borderWidthCases.length - 1 ? ',' : '';
-        output += `            ("${propName}", ${value}, "${description}")${comma}\n`;
-      });
-      output += `        ]\n`;
 
       output += `    }\n`;
     }
@@ -135,8 +107,6 @@ extension DesignTokens {
     /// Border radius tokens
     enum BorderRadius {
 `;
-      // Generate individual properties
-      const borderRadiusCases = [];
       borderRadius.forEach(({ name, value, description }) => {
         if (description) {
           output += `        /// ${description}\n`;
@@ -147,19 +117,7 @@ extension DesignTokens {
           propName = '_' + propName;
         }
         output += `        static let ${propName}: CGFloat = ${value}\n`;
-
-        // Store for allCases array
-        borderRadiusCases.push({ propName, value, description: description || '' });
       });
-
-      // Generate allCases array
-      output += `\n        /// All border radius tokens with their metadata\n`;
-      output += `        static let allCases: [(name: String, value: CGFloat, description: String)] = [\n`;
-      borderRadiusCases.forEach(({ propName, value, description }, index) => {
-        const comma = index < borderRadiusCases.length - 1 ? ',' : '';
-        output += `            ("${propName}", ${value}, "${description}")${comma}\n`;
-      });
-      output += `        ]\n`;
 
       output += `    }\n`;
     }

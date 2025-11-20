@@ -17,6 +17,28 @@
         }
       ]
     },
+    "ios-builtin-test": {
+      "transformGroup": "ios-swift",
+      "buildPath": "build/ios-swift-builtin/",
+      "files": [
+        {
+          "destination": "DesignTokens-Builtin-Enum.swift",
+          "format": "ios-swift/enum.swift",
+          "className": "DesignTokens",
+          "filter": {
+            "$type": "dimension"
+          }
+        },
+        {
+          "destination": "DesignTokens-Builtin-Class.swift",
+          "format": "ios-swift/class.swift",
+          "className": "DesignTokens",
+          "filter": {
+            "$type": "dimension"
+          }
+        }
+      ]
+    },
     "ios-spacing": {
       "transforms": [
         "name/pascal"
