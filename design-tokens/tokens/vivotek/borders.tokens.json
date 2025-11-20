@@ -1,0 +1,57 @@
+{
+  "borders": {
+    "$description": "Border width and radius tokens for consistent shapes and outlines",
+    "width": {
+      "$type": "dimension",
+      "$description": "Border width scale",
+      "none": {
+        "$value": "0px",
+        "$description": "No border"
+      },
+      "sm": {
+        "$value": "1px",
+        "$description": "Thin border"
+      },
+      "md": {
+        "$value": "2px",
+        "$description": "Medium border"
+      },
+      "lg": {
+        "$value": "4px",
+        "$description": "Thick border"
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$description": "Border radius scale for rounded corners",
+      "none": {
+        "$value": "0px",
+        "$description": "No rounding - sharp corners"
+      },
+      "sm": {
+        "$value": "0.125rem",
+        "$description": "2px - Subtle rounding"
+      },
+      "md": {
+        "$value": "0.25rem",
+        "$description": "4px - Standard rounding"
+      },
+      "lg": {
+        "$value": "0.5rem",
+        "$description": "8px - Noticeable rounding"
+      },
+      "xl": {
+        "$value": "0.75rem",
+        "$description": "12px - Large rounding"
+      },
+      "2xl": {
+        "$value": "1rem",
+        "$description": "16px - Extra large rounding"
+      },
+      "full": {
+        "$value": "9999px",
+        "$description": "Full rounding - circular/pill shapes"
+      }
+    }
+  }
+}

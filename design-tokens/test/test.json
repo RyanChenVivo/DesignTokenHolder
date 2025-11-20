@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "test": {
+      "key": "{colors.test}",
+      "$type": "color",
+      "$value": "#007fff",
+      "filePath": "test-token.json",
+      "isSource": true,
+      "original": {
+        "$type": "color",
+        "$value": "hsl(210, 100%, 50%)",
+        "key": "{colors.test}"
+      },
+      "name": "test",
+      "attributes": {},
+      "path": [
+        "colors",
+        "test"
+      ]
+    }
+  }
+}

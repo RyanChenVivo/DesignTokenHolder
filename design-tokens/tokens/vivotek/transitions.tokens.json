@@ -1,0 +1,65 @@
+{
+  "transitions": {
+    "$description": "Transition duration and easing tokens for consistent motion - respects prefers-reduced-motion",
+    "duration": {
+      "$type": "duration",
+      "$description": "Transition duration scale",
+      "fast": {
+        "$value": "150ms",
+        "$description": "Fast transition - micro-interactions"
+      },
+      "base": {
+        "$value": "200ms",
+        "$description": "Base transition - standard animations"
+      },
+      "slow": {
+        "$value": "300ms",
+        "$description": "Slow transition - deliberate animations"
+      },
+      "slower": {
+        "$value": "500ms",
+        "$description": "Slower transition - prominent animations"
+      }
+    },
+    "easing": {
+      "$type": "cubicBezier",
+      "$description": "Easing function curves for natural motion",
+      "linear": {
+        "$value": [0, 0, 1, 1],
+        "$description": "Linear easing - constant speed",
+        "$extensions": {
+          "com.vivotek": {
+            "cssValue": "linear"
+          }
+        }
+      },
+      "in": {
+        "$value": [0.4, 0, 1, 1],
+        "$description": "Ease-in - accelerating motion",
+        "$extensions": {
+          "com.vivotek": {
+            "cssValue": "cubic-bezier(0.4, 0, 1, 1)"
+          }
+        }
+      },
+      "out": {
+        "$value": [0, 0, 0.2, 1],
+        "$description": "Ease-out - decelerating motion",
+        "$extensions": {
+          "com.vivotek": {
+            "cssValue": "cubic-bezier(0, 0, 0.2, 1)"
+          }
+        }
+      },
+      "in-out": {
+        "$value": [0.4, 0, 0.2, 1],
+        "$description": "Ease-in-out - smooth acceleration and deceleration",
+        "$extensions": {
+          "com.vivotek": {
+            "cssValue": "cubic-bezier(0.4, 0, 0.2, 1)"
+          }
+        }
+      }
+    }
+  }
+}

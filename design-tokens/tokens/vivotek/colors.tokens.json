@@ -1,0 +1,123 @@
+{
+  "colors": {
+    "$type": "color",
+    "$description": "VIVOTEK brand color tokens - primitive color scales",
+    "neutral": {
+      "$description": "Neutral grayscale for backgrounds, borders, and text",
+      "50": {
+        "$value": "hsl(0, 0%, 98%)",
+        "$description": "Lightest neutral - near white"
+      },
+      "100": {
+        "$value": "hsl(0, 0%, 96%)"
+      },
+      "200": {
+        "$value": "hsl(0, 0%, 90%)"
+      },
+      "300": {
+        "$value": "hsl(0, 0%, 83%)"
+      },
+      "400": {
+        "$value": "hsl(0, 0%, 64%)"
+      },
+      "500": {
+        "$value": "hsl(0, 0%, 45%)",
+        "$description": "Mid neutral - balanced gray"
+      },
+      "600": {
+        "$value": "hsl(0, 0%, 32%)"
+      },
+      "700": {
+        "$value": "hsl(0, 0%, 25%)"
+      },
+      "800": {
+        "$value": "hsl(0, 0%, 15%)"
+      },
+      "900": {
+        "$value": "hsl(0, 0%, 9%)"
+      },
+      "950": {
+        "$value": "hsl(0, 0%, 4%)",
+        "$description": "Darkest neutral - near black"
+      }
+    },
+    "brand": {
+      "$description": "VIVOTEK blue brand color scale",
+      "50": {
+        "$value": "hsl(210, 100%, 97%)",
+        "$description": "Lightest brand blue"
+      },
+      "100": {
+        "$value": "hsl(210, 100%, 95%)"
+      },
+      "200": {
+        "$value": "hsl(210, 100%, 88%)"
+      },
+      "300": {
+        "$value": "hsl(210, 100%, 78%)"
+      },
+      "400": {
+        "$value": "hsl(210, 100%, 65%)"
+      },
+      "500": {
+        "$value": "hsl(210, 100%, 50%)",
+        "$description": "Core brand blue"
+      },
+      "600": {
+        "$value": "hsl(210, 100%, 45%)"
+      },
+      "700": {
+        "$value": "hsl(210, 100%, 38%)"
+      },
+      "800": {
+        "$value": "hsl(210, 100%, 30%)"
+      },
+      "900": {
+        "$value": "hsl(210, 100%, 22%)"
+      },
+      "950": {
+        "$value": "hsl(210, 100%, 15%)",
+        "$description": "Darkest brand blue"
+      }
+    },
+    "white": {
+      "$value": "hsl(0, 0%, 100%)",
+      "$description": "Pure white for foregrounds"
+    },
+    "semantic": {
+      "$description": "Success, warning, error, and info colors (primitives)",
+      "success": {
+        "$value": "hsl(142, 71%, 30%)",
+        "$description": "Success color - adjusted for WCAG AA 4.5:1 contrast"
+      },
+      "success-light": {
+        "$value": "hsl(142, 71%, 97%)",
+        "$description": "Success background tint"
+      },
+      "warning": {
+        "$value": "hsl(38, 92%, 32%)",
+        "$description": "Warning color - adjusted for WCAG AA 4.5:1 contrast"
+      },
+      "warning-light": {
+        "$value": "hsl(38, 92%, 97%)",
+        "$description": "Warning background tint"
+      },
+      "error": {
+        "$value": "hsl(0, 84%, 50%)",
+        "$description": "Error color - adjusted for WCAG AA 4.5:1 contrast"
+      },
+      "error-light": {
+        "$value": "hsl(0, 84%, 97%)",
+        "$description": "Error background tint"
+      },
+      "info": {
+        "$value": "hsl(199, 89%, 36%)",
+        "$description": "Info color - adjusted for WCAG AA 4.5:1 contrast"
+      },
+      "info-light": {
+        "$value": "hsl(199, 89%, 97%)",
+        "$description": "Info background tint"
+      }
+    }
+  }
+}

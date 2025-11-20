@@ -1,0 +1,296 @@
+{
+  "colors": {
+    "$type": "color",
+    "$description": "Dark theme color tokens - inverted scales and adjusted semantic colors",
+    "neutral-dark": {
+      "$description": "Inverted neutral scale for dark theme",
+      "50": {
+        "$value": "hsl(0, 0%, 4%)",
+        "$description": "Darkest neutral for dark theme backgrounds"
+      },
+      "100": {
+        "$value": "hsl(0, 0%, 9%)"
+      },
+      "200": {
+        "$value": "hsl(0, 0%, 15%)"
+      },
+      "300": {
+        "$value": "hsl(0, 0%, 25%)"
+      },
+      "400": {
+        "$value": "hsl(0, 0%, 32%)"
+      },
+      "500": {
+        "$value": "hsl(0, 0%, 45%)"
+      },
+      "600": {
+        "$value": "hsl(0, 0%, 64%)"
+      },
+      "700": {
+        "$value": "hsl(0, 0%, 83%)"
+      },
+      "800": {
+        "$value": "hsl(0, 0%, 90%)"
+      },
+      "900": {
+        "$value": "hsl(0, 0%, 96%)"
+      },
+      "950": {
+        "$value": "hsl(0, 0%, 98%)",
+        "$description": "Lightest neutral for dark theme text"
+      }
+    },
+    "brand-dark": {
+      "$description": "Adjusted brand scale for dark theme",
+      "50": {
+        "$value": "hsl(210, 100%, 15%)"
+      },
+      "100": {
+        "$value": "hsl(210, 100%, 22%)"
+      },
+      "200": {
+        "$value": "hsl(210, 100%, 30%)"
+      },
+      "300": {
+        "$value": "hsl(210, 100%, 38%)"
+      },
+      "400": {
+        "$value": "hsl(210, 100%, 45%)"
+      },
+      "500": {
+        "$value": "hsl(210, 100%, 55%)",
+        "$description": "Core brand blue for dark theme"
+      },
+      "600": {
+        "$value": "hsl(210, 100%, 65%)"
+      },
+      "700": {
+        "$value": "hsl(210, 100%, 75%)"
+      },
+      "800": {
+        "$value": "hsl(210, 100%, 85%)"
+      },
+      "900": {
+        "$value": "hsl(210, 100%, 92%)"
+      },
+      "950": {
+        "$value": "hsl(210, 100%, 97%)"
+      }
+    },
+    "semantic-dark": {
+      "$description": "Semantic state colors and shadcn/ui tokens for dark theme",
+      "success": {
+        "$value": "hsl(142, 71%, 55%)",
+        "$description": "Success color for dark theme"
+      },
+      "success-bg": {
+        "$value": "hsl(142, 71%, 15%)",
+        "$description": "Success background for dark theme"
+      },
+      "warning": {
+        "$value": "hsl(38, 92%, 60%)",
+        "$description": "Warning color for dark theme"
+      },
+      "warning-bg": {
+        "$value": "hsl(38, 92%, 15%)",
+        "$description": "Warning background for dark theme"
+      },
+      "error": {
+        "$value": "hsl(0, 84%, 65%)",
+        "$description": "Error color for dark theme"
+      },
+      "error-bg": {
+        "$value": "hsl(0, 84%, 15%)",
+        "$description": "Error background for dark theme"
+      },
+      "info": {
+        "$value": "hsl(199, 89%, 58%)",
+        "$description": "Info color for dark theme"
+      },
+      "info-bg": {
+        "$value": "hsl(199, 89%, 15%)",
+        "$description": "Info background for dark theme"
+      },
+      "background": {
+        "$value": "{colors.neutral-dark.50}",
+        "$type": "color",
+        "$description": "Main application background for dark theme"
+      },
+      "foreground": {
+        "$value": "{colors.neutral-dark.950}",
+        "$type": "color",
+        "$description": "Main text color for dark theme"
+      },
+      "card": {
+        "$value": "{colors.neutral-dark.50}",
+        "$type": "color",
+        "$description": "Card background for dark theme"
+      },
+      "cardForeground": {
+        "$value": "{colors.neutral-dark.950}",
+        "$type": "color",
+        "$description": "Card text color for dark theme"
+      },
+      "popover": {
+        "$value": "{colors.neutral-dark.50}",
+        "$type": "color",
+        "$description": "Popover background for dark theme"
+      },
+      "popoverForeground": {
+        "$value": "{colors.neutral-dark.950}",
+        "$type": "color",
+        "$description": "Popover text color for dark theme"
+      },
+      "border": {
+        "$value": "{colors.neutral-dark.200}",
+        "$type": "color",
+        "$description": "Border color for dark theme"
+      },
+      "input": {
+        "$value": "{colors.neutral-dark.200}",
+        "$type": "color",
+        "$description": "Input border color for dark theme"
+      },
+      "ring": {
+        "$value": "{colors.primary-dark.base}",
+        "$type": "color",
+        "$description": "Focus ring color for dark theme"
+      }
+    },
+    "primary-dark": {
+      "$description": "Primary color for dark theme",
+      "base": {
+        "$value": "{colors.brand-dark.500}",
+        "$description": "Primary color for dark theme"
+      },
+      "foreground": {
+        "$value": "{colors.neutral-dark.50}",
+        "$description": "Text color on primary background in dark theme"
+      },
+      "background": {
+        "$value": "{colors.brand-dark.50}",
+        "$description": "Primary background for dark theme"
+      }
+    },
+    "secondary-dark": {
+      "$description": "Secondary color for dark theme",
+      "base": {
+        "$value": "{colors.neutral-dark.600}",
+        "$description": "Secondary base for dark theme"
+      },
+      "foreground": {
+        "$value": "{colors.neutral-dark.50}",
+        "$description": "Text color on secondary background in dark theme"
+      },
+      "background": {
+        "$value": "{colors.neutral-dark.200}",
+        "$description": "Secondary background for dark theme"
+      }
+    },
+    "success-dark": {
+      "$description": "Success state for dark theme",
+      "base": {
+        "$value": "{colors.semantic-dark.success}",
+        "$description": "Success base for dark theme"
+      },
+      "foreground": {
+        "$value": "{colors.neutral-dark.50}",
+        "$description": "Text color on success background in dark theme"
+      },
+      "background": {
+        "$value": "{colors.semantic-dark.success-bg}",
+        "$description": "Success background for dark theme"
+      }
+    },
+    "warning-dark": {
+      "$description": "Warning state for dark theme",
+      "base": {
+        "$value": "{colors.semantic-dark.warning}",
+        "$description": "Warning base for dark theme"
+      },
+      "foreground": {
+        "$value": "{colors.neutral-dark.50}",
+        "$description": "Text color on warning background in dark theme"
+      },
+      "background": {
+        "$value": "{colors.semantic-dark.warning-bg}",
+        "$description": "Warning background for dark theme"
+      }
+    },
+    "error-dark": {
+      "$description": "Error state for dark theme",
+      "base": {
+        "$value": "{colors.semantic-dark.error}",
+        "$description": "Error base for dark theme"
+      },
+      "foreground": {
+        "$value": "{colors.neutral-dark.50}",
+        "$description": "Text color on error background in dark theme"
+      },
+      "background": {
+        "$value": "{colors.semantic-dark.error-bg}",
+        "$description": "Error background for dark theme"
+      }
+    },
+    "info-dark": {
+      "$description": "Info state for dark theme",
+      "base": {
+        "$value": "{colors.semantic-dark.info}",
+        "$description": "Info base for dark theme"
+      },
+      "foreground": {
+        "$value": "{colors.neutral-dark.50}",
+        "$description": "Text color on info background in dark theme"
+      },
+      "background": {
+        "$value": "{colors.semantic-dark.info-bg}",
+        "$description": "Info background for dark theme"
+      }
+    },
+    "destructive-dark": {
+      "$description": "Destructive action for dark theme",
+      "base": {
+        "$value": "{colors.semantic-dark.error}",
+        "$description": "Destructive base for dark theme"
+      },
+      "foreground": {
+        "$value": "{colors.neutral-dark.50}",
+        "$description": "Text color on destructive background in dark theme"
+      },
+      "background": {
+        "$value": "{colors.semantic-dark.error-bg}",
+        "$description": "Destructive background for dark theme"
+      }
+    },
+    "muted-dark": {
+      "$description": "Muted colors for dark theme",
+      "base": {
+        "$value": "{colors.neutral-dark.200}",
+        "$description": "Muted base for dark theme"
+      },
+      "foreground": {
+        "$value": "{colors.neutral-dark.600}",
+        "$description": "Muted text for dark theme"
+      },
+      "background": {
+        "$value": "{colors.neutral-dark.200}",
+        "$description": "Muted background for dark theme"
+      }
+    },
+    "accent-dark": {
+      "$description": "Accent colors for dark theme",
+      "base": {
+        "$value": "{colors.brand-dark.100}",
+        "$description": "Accent base for dark theme"
+      },
+      "foreground": {
+        "$value": "{colors.brand-dark.800}",
+        "$description": "Accent text for dark theme"
+      },
+      "background": {
+        "$value": "{colors.brand-dark.50}",
+        "$description": "Accent background for dark theme"
+      }
+    }
+  }
+}

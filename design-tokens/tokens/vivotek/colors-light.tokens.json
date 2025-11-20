@@ -1,0 +1,189 @@
+{
+  "colors": {
+    "$type": "color",
+    "$description": "Light theme semantic color tokens - context-based colors using aliases",
+    "primary": {
+      "$description": "Primary brand color for interactive elements",
+      "base": {
+        "$value": "hsl(210, 100%, 42%)",
+        "$description": "Primary color - darkened from brand 500 to meet WCAG AA contrast"
+      },
+      "foreground": {
+        "$value": "{colors.white}",
+        "$description": "Text color on primary background"
+      },
+      "background": {
+        "$value": "{colors.brand.50}",
+        "$description": "Light primary background"
+      }
+    },
+    "secondary": {
+      "$description": "Secondary neutral color for less prominent elements",
+      "base": {
+        "$value": "{colors.neutral.500}",
+        "$description": "Secondary base color"
+      },
+      "foreground": {
+        "$value": "{colors.white}",
+        "$description": "Text color on secondary background"
+      },
+      "background": {
+        "$value": "{colors.neutral.100}",
+        "$description": "Light secondary background"
+      }
+    },
+    "success": {
+      "$description": "Success state colors",
+      "base": {
+        "$value": "{colors.semantic.success}",
+        "$description": "Success base color - WCAG AA compliant"
+      },
+      "foreground": {
+        "$value": "{colors.white}",
+        "$description": "Text color on success background"
+      },
+      "background": {
+        "$value": "{colors.semantic.success-light}",
+        "$description": "Light success background"
+      }
+    },
+    "warning": {
+      "$description": "Warning state colors",
+      "base": {
+        "$value": "{colors.semantic.warning}",
+        "$description": "Warning base color - WCAG AA compliant"
+      },
+      "foreground": {
+        "$value": "{colors.white}",
+        "$description": "Text color on warning background"
+      },
+      "background": {
+        "$value": "{colors.semantic.warning-light}",
+        "$description": "Light warning background"
+      }
+    },
+    "error": {
+      "$description": "Error state colors",
+      "base": {
+        "$value": "{colors.semantic.error}",
+        "$description": "Error base color - WCAG AA compliant"
+      },
+      "foreground": {
+        "$value": "{colors.white}",
+        "$description": "Text color on error background"
+      },
+      "background": {
+        "$value": "{colors.semantic.error-light}",
+        "$description": "Light error background"
+      }
+    },
+    "info": {
+      "$description": "Info state colors",
+      "base": {
+        "$value": "{colors.semantic.info}",
+        "$description": "Info base color - WCAG AA compliant"
+      },
+      "foreground": {
+        "$value": "{colors.white}",
+        "$description": "Text color on info background"
+      },
+      "background": {
+        "$value": "{colors.semantic.info-light}",
+        "$description": "Light info background"
+      }
+    },
+    "destructive": {
+      "$description": "Destructive action colors",
+      "base": {
+        "$value": "{colors.semantic.error}",
+        "$description": "Destructive base color - uses error color"
+      },
+      "foreground": {
+        "$value": "{colors.white}",
+        "$description": "Text color on destructive background"
+      },
+      "background": {
+        "$value": "{colors.semantic.error-light}",
+        "$description": "Light destructive background"
+      }
+    },
+    "muted": {
+      "$description": "Muted colors for subtle UI elements",
+      "base": {
+        "$value": "{colors.neutral.100}",
+        "$description": "Muted base color"
+      },
+      "foreground": {
+        "$value": "hsl(0, 0%, 42%)",
+        "$description": "Muted text color - darkened to meet WCAG AA contrast"
+      },
+      "background": {
+        "$value": "{colors.neutral.100}",
+        "$description": "Muted background"
+      }
+    },
+    "accent": {
+      "$description": "Accent colors for highlights and emphasis",
+      "base": {
+        "$value": "{colors.brand.100}",
+        "$description": "Light accent base - subtle blue background"
+      },
+      "foreground": {
+        "$value": "{colors.brand.700}",
+        "$description": "Accent text color - darker blue for contrast"
+      },
+      "background": {
+        "$value": "{colors.brand.50}",
+        "$description": "Lightest accent background"
+      }
+    },
+    "semantic": {
+      "$description": "Core shadcn/ui semantic tokens for consistent theming",
+      "background": {
+        "$value": "{colors.neutral.50}",
+        "$type": "color",
+        "$description": "Main application background color"
+      },
+      "foreground": {
+        "$value": "{colors.neutral.950}",
+        "$type": "color",
+        "$description": "Main text color for maximum readability"
+      },
+      "card": {
+        "$value": "{colors.white}",
+        "$type": "color",
+        "$description": "Card background color"
+      },
+      "cardForeground": {
+        "$value": "{colors.neutral.950}",
+        "$type": "color",
+        "$description": "Card text color"
+      },
+      "popover": {
+        "$value": "{colors.white}",
+        "$type": "color",
+        "$description": "Popover background color"
+      },
+      "popoverForeground": {
+        "$value": "{colors.neutral.950}",
+        "$type": "color",
+        "$description": "Popover text color"
+      },
+      "border": {
+        "$value": "{colors.neutral.200}",
+        "$type": "color",
+        "$description": "Border color for UI elements"
+      },
+      "input": {
+        "$value": "{colors.neutral.200}",
+        "$type": "color",
+        "$description": "Input border color"
+      },
+      "ring": {
+        "$value": "{colors.primary.base}",
+        "$type": "color",
+        "$description": "Focus ring color for accessibility"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "breakpoints": {
+    "$type": "dimension",
+    "$description": "Responsive breakpoints for consistent device targeting - mobile-first approach",
+    "mobile": {
+      "$value": "320px",
+      "$description": "Mobile breakpoint - Tailwind sm equivalent"
+    },
+    "tablet": {
+      "$value": "768px",
+      "$description": "Tablet breakpoint - Tailwind md equivalent"
+    },
+    "laptop": {
+      "$value": "1366px",
+      "$description": "Laptop breakpoint - Tailwind lg/xl equivalent"
+    },
+    "desktop": {
+      "$value": "1920px",
+      "$description": "Desktop breakpoint - Tailwind 2xl equivalent"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "shadows": {
+    "$description": "Shadow tokens for elevation - DTCG shadow type uses composite structure",
+    "$extensions": {
+      "com.vivotek": {
+        "note": "Shadows stored as CSS shadow strings for compatibility with current build system"
+      }
+    },
+    "light": {
+      "$description": "Light theme shadows - subtle elevation",
+      "sm": {
+        "$value": "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+        "$type": "shadow",
+        "$description": "Small shadow - subtle depth"
+      },
+      "md": {
+        "$value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+        "$type": "shadow",
+        "$description": "Medium shadow - card elevation"
+      },
+      "lg": {
+        "$value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+        "$type": "shadow",
+        "$description": "Large shadow - modal elevation"
+      },
+      "xl": {
+        "$value": "0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)",
+        "$type": "shadow",
+        "$description": "Extra large shadow - prominent elevation"
+      },
+      "2xl": {
+        "$value": "0 25px 50px -12px rgb(0 0 0 / 0.25)",
+        "$type": "shadow",
+        "$description": "2XL shadow - maximum elevation"
+      }
+    },
+    "dark": {
+      "$description": "Dark theme shadows - more prominent for visibility",
+      "sm": {
+        "$value": "0 1px 2px 0 rgb(0 0 0 / 0.3)",
+        "$type": "shadow",
+        "$description": "Small shadow for dark theme"
+      },
+      "md": {
+        "$value": "0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3)",
+        "$type": "shadow",
+        "$description": "Medium shadow for dark theme"
+      },
+      "lg": {
+        "$value": "0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.3)",
+        "$type": "shadow",
+        "$description": "Large shadow for dark theme"
+      },
+      "xl": {
+        "$value": "0 20px 25px -5px rgb(0 0 0 / 0.5), 0 8px 10px -6px rgb(0 0 0 / 0.4)",
+        "$type": "shadow",
+        "$description": "Extra large shadow for dark theme"
+      },
+      "2xl": {
+        "$value": "0 25px 50px -12px rgb(0 0 0 / 0.6)",
+        "$type": "shadow",
+        "$description": "2XL shadow for dark theme"
+      }
+    }
+  }
+}

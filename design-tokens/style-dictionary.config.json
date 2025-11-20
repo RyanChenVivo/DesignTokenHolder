@@ -1,0 +1,66 @@
+{
+  "source": ["tokens/**/*.json"],
+  "platforms": {
+    "ios-assets": {
+      "transforms": [
+        "color/hsl-to-hex",
+        "name/pascal"
+      ],
+      "buildPath": "build/ios-assets/",
+      "files": [
+        {
+          "destination": "DesignTokens.xcassets",
+          "format": "ios-color-assets",
+          "options": {
+            "showFileHeader": false
+          }
+        }
+      ]
+    },
+    "ios-spacing": {
+      "transforms": [
+        "name/pascal"
+      ],
+      "buildPath": "build/ios-swift/",
+      "files": [
+        {
+          "destination": "DesignTokens+Spacing.swift",
+          "format": "ios-spacing-constants",
+          "options": {
+            "showFileHeader": false
+          }
+        }
+      ]
+    },
+    "ios-typography": {
+      "transforms": [
+        "name/pascal"
+      ],
+      "buildPath": "build/ios-swift/",
+      "files": [
+        {
+          "destination": "DesignTokens+Typography.swift",
+          "format": "ios-typography",
+          "options": {
+            "showFileHeader": false
+          }
+        }
+      ]
+    },
+    "ios-shadows": {
+      "transforms": [
+        "name/pascal"
+      ],
+      "buildPath": "build/ios-swift/",
+      "files": [
+        {
+          "destination": "DesignTokens+Shadows.swift",
+          "format": "ios-shadows",
+          "options": {
+            "showFileHeader": false
+          }
+        }
+      ]
+    }
+  }
+}
