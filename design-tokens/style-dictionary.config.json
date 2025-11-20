@@ -3,7 +3,7 @@
   "platforms": {
     "ios-assets": {
       "transforms": [
-        "color/hsl-to-hex",
+        "color/hex",
         "name/pascal"
       ],
       "buildPath": "build/ios-assets/",
